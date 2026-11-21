@@ -4,6 +4,7 @@
     <string name="welcomBranch"> Welcome devops_newProject</string>
 
     <string name="about"> Hungry? order now !today</string>
+    <string name="Cartempty"> cart empty</string>
 
 
 </resources>
