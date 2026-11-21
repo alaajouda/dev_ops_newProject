@@ -5,6 +5,8 @@
 
     <string name="about"> Hungry? order now !today</string>
     <string name="Cartempty"> cart empty</string>
+    <string name="cartItem"> cartItem </string>
+
 
 
 </resources>
