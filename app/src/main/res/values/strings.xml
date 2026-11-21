@@ -2,5 +2,6 @@
     <string name="app_name">devops_newProject</string>
     <string name="hello"> Hello devops_newProject</string>
     <string name="welcomBranch"> Welcome devops_newProject</string>
+    <string name="about"> FoodOrderVersion 1.0</string>
 
 </resources>
