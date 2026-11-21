@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">devops_newProject</string>
+    <string name="hello"> Hello devops_newProject</string>
+
 </resources>
