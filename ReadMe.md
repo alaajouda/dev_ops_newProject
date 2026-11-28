@@ -1,5 +1,5 @@
 Hello Android Studio
 Hi alaa
-<<<<<<<<HEAD
+<<<<<<<HEAD
 test
 add feature clear
