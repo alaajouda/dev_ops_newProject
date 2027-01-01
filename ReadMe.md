@@ -1,7 +1,5 @@
-Hello Android Studio
+#Dev Ops
 Hi alaa
-<<<<<<< HEAD
-test
-add feature clear
+
 
 
