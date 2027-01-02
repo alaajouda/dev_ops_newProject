@@ -9,7 +9,8 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class cart extends AppCompatActivity {
-    static  final  String cart_empty="the cart is empty";
+    static    String cart_empty="the cart is empty";
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
